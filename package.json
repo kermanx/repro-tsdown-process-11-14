@@ -1,0 +1,13 @@
+{
+  "name": "tsdown-process",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.21.0",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsdown": "^0.16.4"
+  }
+}
